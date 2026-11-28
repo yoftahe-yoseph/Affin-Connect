@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Affin Connect",
+    "slug": "affin-connect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "affinconnect",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3F6F4"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.affinconnect.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Affin Connect uses your location to highlight nearby verified Hawassa shops and neighborhoods.",
+        "NSPhotoLibraryUsageDescription": "Affin Connect accesses your photo library so verified sellers can upload shop logos, covers, and product photos.",
+        "NSCameraUsageDescription": "Affin Connect uses your camera so verified sellers can capture shop and product photos.",
+        "LSApplicationQueriesSchemes": ["tel", "mailto", "maps", "comgooglemaps"]
+      }
+    },
+    "android": {
+      "package": "com.affinconnect.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F4C44"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Affin Connect to detect your Hawassa neighborhood and show the nearest verified shops."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Affin Connect to access your photos to upload shop logos, covers, and product listings.",
+          "cameraPermission": "Allow Affin Connect to use your camera to capture shop and product photos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
